@@ -1,0 +1,100 @@
+{
+    "ssbp": "SuperPatch.ssbp",
+    "ssbpVersion": 4,
+    "pixelsPerUnit": 38.0,
+    "textures": [
+        "SuperPatch_Atlas.png"
+    ],
+    "packs": [
+        "01_wait.ssae",
+        "02_attack.ssae",
+        "03_damage.ssae",
+        "04_move.ssae",
+        "05_win.ssae",
+        "06_skill_lv1.ssae",
+        "07_move_back.ssae"
+    ],
+    "animations": [
+        {
+            "playName": "01_wait/01_wait",
+            "frames": 40,
+            "fps": 30,
+            "loop": true,
+            "cocosLoopArgument": 0,
+            "events": []
+        },
+        {
+            "playName": "02_attack/02_attack",
+            "frames": 49,
+            "fps": 30,
+            "loop": false,
+            "cocosLoopArgument": 1,
+            "events": [
+                "0:[range:long]",
+                "20:[event:playEffNormalAttack]"
+            ]
+        },
+        {
+            "playName": "03_damage/03_damage",
+            "frames": 10,
+            "fps": 30,
+            "loop": false,
+            "cocosLoopArgument": 1,
+            "events": []
+        },
+        {
+            "playName": "04_move/04_move",
+            "frames": 8,
+            "fps": 30,
+            "loop": true,
+            "cocosLoopArgument": 0,
+            "events": []
+        },
+        {
+            "playName": "05_win/05_win",
+            "frames": 96,
+            "fps": 30,
+            "loop": false,
+            "cocosLoopArgument": 1,
+            "events": [
+                "24:[event:loopStart]",
+                "95:[event:loopEnd]"
+            ]
+        },
+        {
+            "playName": "06_skill_lv1/06_skill_lv1",
+            "frames": 156,
+            "fps": 30,
+            "loop": false,
+            "cocosLoopArgument": 1,
+            "events": [
+                "0:[range:long]",
+                "31:[event:stop]",
+                "35:[event:catch]",
+                "87:[event:hit,rate:0.4]",
+                "89:[event:hit,rate:0.2]",
+                "91:[event:hit,rate:0.6]",
+                "94:[event:hit,rate:0.3]",
+                "96:[event:hit,rate:0.5]",
+                "98:[event:hit,rate:0.2]",
+                "100:[event:hit,rate:0.7]",
+                "102:[event:hit,rate:0.4]",
+                "105:[event:hit,rate:0.6]",
+                "107:[event:hit,rate:0.3]",
+                "109:[event:hit,rate:0.5]",
+                "111:[event:hit,rate:0.8]",
+                "115:[event:hit,rate:1]",
+                "151:[event:release]",
+                "155:[event:next]"
+            ]
+        },
+        {
+            "playName": "07_move_back/07_move_back",
+            "frames": 9,
+            "fps": 30,
+            "loop": false,
+            "cocosLoopArgument": 1,
+            "events": []
+        }
+    ]
+}
