@@ -1,0 +1,83 @@
+[Golden Rage of the Hajike King] Super Patch
+Series: Bobobo-bo Bo-bobo
+Type: Thunder (Yellow)
+Class: DPS
+Grade: Limited
+Rarity: 5-star to 6-star
+Base stats: HP 17,250 | ATK 2,700 | REC 1,450
+
+CUSTOM SKILL LEVELS 1-15
+The base stats stay the same across skill levels. The intermediate
+levels are proposed upgrades, not official data or playtested values.
+
+ULTIMATE ATTACK - Super Hajike Barrage
+Hit one enemy. Check whether the target already has Attack Down.
+If so, add the bonus to the base damage multiplier. Then apply
+Attack Down to the target for 2 turns. The first hit does not
+trigger its own bonus.
+
+ Lv | Base damage | Bonus vs. Attack Down | Total with bonus | Attack Down
+----|-------------|-----------------------|------------------|-------------
+ 1  |     459%    |          +30%         |       489%       |      5%
+ 2  |     461%    |          +30%         |       491%       |      5%
+ 3  |     465%    |          +30%         |       495%       |      5%
+ 4  |     473%    |          +30%         |       503%       |      5%
+ 5  |     483%    |          +30%         |       513%       |      5%
+ 6  |     495%    |          +30%         |       525%       |      5%
+ 7  |     510%    |          +30%         |       540%       |      5%
+ 8  |     525%    |          +30%         |       555%       |      5%
+ 9  |     540%    |          +30%         |       570%       |      5%
+ 10 |     540%    |          +50%         |       590%       |      5%
+ 11 |     540%    |          +65%         |       605%       |      5%
+ 12 |     540%    |          +80%         |       620%       |     10%
+ 13 |     540%    |          +90%         |       630%       |     10%
+ 14 |     540%    |         +100%         |       640%       |     10%
+ 15 |     540%    |         +100%         |       640%       |     15%
+
+BUDDY SKILL - I'm the Real Main Character!
+Convert 1 random normal bubble into a Skill Bubble. Then convert
+the listed number of Green, Blue or Block bubbles to Yellow,
+counting all three colors together. Boost Ultimate Attack Damage
+for Yellow team members for 2 turns.
+
+ Lv | Skill Bubble base damage | Bubbles to Yellow | Ultimate boost | Cooldown
+----|--------------------------|-------------------|----------------|----------
+ 1  |           110%           |         3         |      +15%      | 13 turns
+ 2  |           110%           |         3         |      +15%      | 12 turns
+ 3  |           110%           |         3         |      +15%      | 11 turns
+ 4  |           110%           |         3         |      +15%      | 10 turns
+ 5  |           110%           |         3         |      +15%      | 9 turns
+ 6  |           110%           |         3         |      +15%      | 8 turns
+ 7  |           110%           |         4         |      +18%      | 8 turns
+ 8  |           120%           |         4         |      +18%      | 8 turns
+ 9  |           120%           |         5         |      +21%      | 8 turns
+ 10 |           130%           |         5         |      +21%      | 8 turns
+ 11 |           130%           |         6         |      +21%      | 8 turns
+ 12 |           130%           |         6         |      +25%      | 8 turns
+ 13 |           140%           |         6         |      +25%      | 8 turns
+ 14 |           140%           |         6         |      +27%      | 8 turns
+ 15 |           140%           |         6         |      +30%      | 8 turns
+
+CHARACTERISTIC - Uncontrollable Hajike Rage
+At every level, Super Patch is immune to Bubble Extension and
+gets Double Tap (2 actions) on adventure turns 3, 7 and 11.
+The low-HP bonus adds to his regular ATK boost when team HP
+is 50% or lower.
+
+ Lv | ATK boost | Extra ATK at HP <= 50% | Total ATK boost at HP <= 50%
+----|-----------|------------------------|------------------------------
+ 1  |    + 5%   |          + 5%          |             +10%
+ 2  |    + 6%   |          + 5%          |             +11%
+ 3  |    + 7%   |          + 5%          |             +12%
+ 4  |    + 8%   |          + 5%          |             +13%
+ 5  |    + 9%   |          + 5%          |             +14%
+ 6  |    +10%   |          + 5%          |             +15%
+ 7  |    +12%   |          + 5%          |             +17%
+ 8  |    +14%   |          + 5%          |             +19%
+ 9  |    +16%   |          + 5%          |             +21%
+ 10 |    +18%   |          + 5%          |             +23%
+ 11 |    +20%   |          + 5%          |             +25%
+ 12 |    +20%   |          +10%          |             +30%
+ 13 |    +22%   |          +10%          |             +32%
+ 14 |    +25%   |          +10%          |             +35%
+ 15 |    +25%   |          +15%          |             +40%
