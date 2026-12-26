@@ -8,19 +8,17 @@ The character was animated in Unity and exported to SpriteStudio binary assets f
 
 ## Animation showcase
 
-Seven animations are included at 30 FPS. The sheets below show sampled frames from Unity (top), the SS6 binary export (middle), and the visual difference (bottom).
+Seven animations are included at 30 FPS. These looping GIFs were rendered frame by frame in Unity directly from the SS6 SSBP file using the standalone exporter preview. The comparison sheets show sampled Unity poses (top), binary export poses (middle), and the visual difference (bottom).
 
-| Animation | Play name | Frame comparison |
-|---|---|---|
-| Idle | `01_wait/01_wait` | [Preview](Previews/01_wait.png) |
-| Normal attack | `02_attack/02_attack` | [Preview](Previews/02_attack.png) |
-| Damage | `03_damage/03_damage` | [Preview](Previews/03_damage.png) |
-| Run | `04_move/04_move` | [Preview](Previews/04_move.png) |
-| Victory | `05_win/05_win` | [Preview](Previews/05_win.png) |
-| Ultimate attack — Super Hajike Barrage | `06_skill_lv1/06_skill_lv1` | [Preview](Previews/06_skill_lv1.png) |
-| Move back | `07_move_back/07_move_back` | [Preview](Previews/07_move_back.png) |
-
-![Super Hajike Barrage animation frame comparison](Previews/06_skill_lv1.png)
+| Animation | Animated preview | Play name | Frame comparison |
+|---|---|---|---|
+| Idle | <img src="Previews/01_wait.gif" width="180" alt="Idle animation"> | `01_wait/01_wait` | [Sheet](Previews/01_wait.png) |
+| Normal attack | <img src="Previews/02_attack.gif" width="180" alt="Normal attack animation"> | `02_attack/02_attack` | [Sheet](Previews/02_attack.png) |
+| Damage | <img src="Previews/03_damage.gif" width="180" alt="Damage animation"> | `03_damage/03_damage` | [Sheet](Previews/03_damage.png) |
+| Run | <img src="Previews/04_move.gif" width="180" alt="Run animation"> | `04_move/04_move` | [Sheet](Previews/04_move.png) |
+| Victory | <img src="Previews/05_win.gif" width="180" alt="Victory animation"> | `05_win/05_win` | [Sheet](Previews/05_win.png) |
+| Ultimate attack — Super Hajike Barrage | <img src="Previews/06_skill_lv1.gif" width="180" alt="Ultimate attack animation"> | `06_skill_lv1/06_skill_lv1` | [Sheet](Previews/06_skill_lv1.png) |
+| Move back | <img src="Previews/07_move_back.gif" width="180" alt="Move back animation"> | `07_move_back/07_move_back` | [Sheet](Previews/07_move_back.png) |
 
 ## Included files
 
@@ -28,7 +26,7 @@ Seven animations are included at 30 FPS. The sheets below show sampled frames fr
 - `SS6/` — SpriteStudio 6 binary (SSBP format 11), texture atlas and animation metadata.
 - `UI_Assets/` — eight character images for banners, thumbnail, panel, cut-in, eye, scene and standard art.
 - [Super Patch game design](Super_Patch_GameDesign.txt) — proposed character stats, ability mechanics and level 1–15 progression.
-- `Previews/` — comparison sheets for all seven animations.
+- `Previews/` — animated GIFs and comparison sheets for all seven animations.
 
 ## Integration and playback
 
@@ -36,7 +34,15 @@ Choose the SS5 or SS6 package that matches your runtime. Keep `SuperPatch.ssbp` 
 
 With a compatible SpriteStudio Cocos2d-x player, load the binary into your resource manager and play the animation names listed above. Return to idle when one-shot animations finish. The skill uses user-data events for hit timing, character capture and release, and the victory animation includes loop markers.
 
-The binaries can also be opened in the custom SSBP preview panel in my Unity SpriteStudio Exporter (`Tools > Animation > SpriteStudio Exporter`). Choose a compatible binary and use the playback controls to inspect its frames; the associated PNG must be available alongside it.
+## Preview the animations in Unity
+
+Install the standalone [Unity SpriteStudio Exporter](https://github.com/abcCrea/Unity-SpriteStudio-Exporter) using Unity Package Manager's **Install package from git URL** option:
+
+```text
+https://github.com/abcCrea/Unity-SpriteStudio-Exporter.git
+```
+
+Then open **Tools > Animation > SpriteStudio Exporter** and use its **SSBP Preview** section to load either `SS5/SuperPatch.ssbp` or `SS6/SuperPatch.ssbp` with the matching PNG alongside it. Select an animation and use the playback controls to inspect each frame. The preview uses the binary and texture directly, without requiring the original Unity character project.
 
 ## Credits
 
